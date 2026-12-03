@@ -1,0 +1,6 @@
+{
+  "name": "網站圖片打包工具",
+  "description": "Extract product data from 1688.com HTML source code and convert it into a WooCommerce-compatible CSV format.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
